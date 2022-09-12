@@ -8,7 +8,7 @@ A licença MIT (também conhecida como Expat) é utilizada para todos os arquivo
 ###### ✅ Permissões
 - Uso para qualquer propósito
 - Modificação 
-- Redistribuição 
+- Redistribuição (de binários e/ou código fonte e/ou Saas)
 - Uso Pessoal 
 
 ###### ❌ Restrições
@@ -21,7 +21,6 @@ A licença MIT (também conhecida como Expat) é utilizada para todos os arquivo
 - Manter os avisos de direitos autorais 
 
 ***Isso não é um aviso legal**
-
 
 _______
 
