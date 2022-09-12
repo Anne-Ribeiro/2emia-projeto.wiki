@@ -2,7 +2,7 @@
 
 ![GitHub](https://img.shields.io/github/license/Anne-Ribeiro/2emia-projeto?style=for-the-badge)
 
-### /Nome do Projeto/ é um projeto Open Source, disponível sob a licença  [`[MIT]`](https://github.com/Anne-Ribeiro/2emia-projeto/blob/30a9b3ecb9994bb1f5958e4ccdb234837f50e56c/LICENSE) 
+### /Nome do Projeto/ é um projeto Open Source, disponível sob a licença  [**[MIT]**](https://github.com/Anne-Ribeiro/2emia-projeto/blob/30a9b3ecb9994bb1f5958e4ccdb234837f50e56c/LICENSE) 
 
 ________
 
