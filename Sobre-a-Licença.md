@@ -17,7 +17,10 @@ A licença MIT (também conhecida como Expat) é utilizada para todos os arquivo
 
 ######  Condições
 
-*Isso não é um aviso legal
+- Distribuir a licença 
+- Manter os avisos de direitos autorais 
+
+***Isso não é um aviso legal**
 
 
 _______
