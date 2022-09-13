@@ -49,7 +49,7 @@ confira a função de cada pasta:
 | src/ | Todos os arquivos relacionados a parte funcional do projeto |
 | assets/ | Arquivos que serão servidos ao cliente |
 | CSS/ | Todos os arquivos .css (folhas de estilo) |
-| Images | Todas as imagens utilizadas no cliente (.svg, png, jpg ...)|
+| Images | Todas as imagens utilizadas no cliente (.svg, .png, .jpg ...)|
 | HTML/ | Todas os arquivos .html (páginas que serão servidas) |
 
 
