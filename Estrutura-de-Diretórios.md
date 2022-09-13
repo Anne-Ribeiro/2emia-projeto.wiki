@@ -19,6 +19,15 @@ O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões par
         ├── components
         │   └── component.html
         └── other.html
-
-
+column 2
 ```
+## Arquivos Importantes:
+
+**Em especial há alguns arquivos importantes de forma pratica e/ou descritiva, que serão listadas abaixo:**
+
+| Arquivos | Função |
+|--- |--- 
+| index.html | Inicia o processo de deploy (sem backend) pelo github. | 
+| LICENSE | Descreve as condições (Licença) em que o projeto é distribuído |
+| row 2 | row 2 column 2 |
+
