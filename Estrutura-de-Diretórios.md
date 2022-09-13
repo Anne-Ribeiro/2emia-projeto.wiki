@@ -1,3 +1,24 @@
 # Estrutura de Diretórios 
 
 O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões para funcionar corretamente por isso se torna vital manter uma estrutura de diretórios simples, organizada e bem documentada. Por isso atualmente utilizamos a segunte estrutura:
+
+
+```
+.
+├── index.html
+├── LICENSE
+├── README.md
+└── src
+    ├── assets
+    │   ├── CSS
+    │   │   └── style.css
+    │   ├── Images
+    │   └── JS
+    │       └── script.js
+    └── HTML
+        ├── components
+        │   └── component.html
+        └── other.html
+
+
+```
