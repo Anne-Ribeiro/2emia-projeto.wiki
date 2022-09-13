@@ -19,7 +19,7 @@ O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões par
         ├── components
         │   └── component.html
         └── other.html
-column 2
+
 ```
 ## Arquivos Importantes:
 
@@ -29,5 +29,6 @@ column 2
 |--- |--- 
 | index.html | Inicia o processo de deploy (sem backend) pelo github. | 
 | LICENSE | Descreve as condições (Licença) em que o projeto é distribuído |
-| row 2 | row 2 column 2 |
+| README.md | Descreve algumas informações básicas do projeto |
+| .gitignore | Define os arquivos que **NÃO** serão subidos para o github |
 
