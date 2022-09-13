@@ -1,6 +1,6 @@
 # Estrutura de Diretórios 
 
-O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões para funcionar corretamente por isso se torna vital manter uma estrutura de diretórios simples, organizada e bem documentada. Por isso atualmente utilizamos a segunte estrutura:
+O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões para funcionar corretamente por isso se torna vital manter uma estrutura de diretórios simples, organizada e bem documentada. Por isso atualmente utilizamos a seguinte estrutura:
 
 
 ```
@@ -23,7 +23,7 @@ O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões par
 ```
 ## Arquivos Importantes:
 
-**Em especial há alguns arquivos importantes de forma pratica e/ou descritiva, que serão listadas abaixo:**
+**Em especial há alguns arquivos importantes de forma prática e/ou descritiva, que serão listadas abaixo:**
 
 | Arquivos | Função |
 |--- |--- 
@@ -39,4 +39,17 @@ O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões par
 
 * Função dos Arquivos
 * Extensão
+
+confira a função de cada pasta: 
+
+
+| Pasta | Função |
+|--- |--- 
+| ./ | Raíz do projeto possui os arquivos mais importantes | 
+| src/ | Todos os arquivos relacionados a parte funcional do projeto |
+| assets/ | Arquivos que serão servidos ao cliente |
+| CSS/ | Todos os arquivos .css (folhas de estilo) |
+| Images | Todas as imagens utilizadas no cliente (.svg, png, jpg ...)|
+| HTML/ | Todas os arquivos .html (páginas que serão servidas) |
+
 
