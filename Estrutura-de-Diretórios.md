@@ -4,19 +4,19 @@ O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões par
 
 
 ```
-.
+./
 ├── index.html
 ├── LICENSE
 ├── README.md
-└── src
-    ├── assets
-    │   ├── CSS
+└── src/
+    ├── assets/
+    │   ├── CSS/
     │   │   └── style.css
-    │   ├── Images
-    │   └── JS
+    │   ├── Images/
+    │   └── JS/
     │       └── script.js
-    └── HTML
-        ├── components
+    └── HTML/
+        ├── components/
         │   └── component.html
         └── other.html
 
@@ -31,4 +31,12 @@ O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões par
 | LICENSE | Descreve as condições (Licença) em que o projeto é distribuído |
 | README.md | Descreve algumas informações básicas do projeto |
 | .gitignore | Define os arquivos que **NÃO** serão subidos para o github |
+
+
+## Pastas e suas funções:
+
+**Dividimos nossos arquivos entre as pastas baseando-se na:**
+
+* Função dos Arquivos
+* Extensão
 
