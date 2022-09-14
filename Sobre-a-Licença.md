@@ -1,5 +1,5 @@
 
-*Esta página detalha sobre as licenças escolhidas para o /Nome do Projeto/*
+*Esta página detalha sobre as licenças escolhidas para o Reddito*
 
 ## ➜ Sobre a Licença MIT - (aplicação)
 
@@ -32,7 +32,7 @@ Para ficar ciente dos detalhes Jurídicos leia a seção intitulada [“GNU Free
 
 _______
 
-### Este documento é parte da documentação do /Nome do Projeto/
+### Este documento é parte da documentação do Reddito
 **Copyright (c) 2022 Anne dos Santos Ribeiro, Carolina Barbosa Pacífico de Almeida, Heloísa Real, Julie Missae Sanday, Maria Clara Gomes Gonçalves, Mateus Felipe da Silveira Vieira**
 
 [![GFDL logo ](https://www.gnu.org/graphics/gfdl-logo.svg)](https://www.gnu.org/licenses/fdl-1.3.html)
