@@ -33,6 +33,7 @@ O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões par
 | LICENSE | Descreve as condições (Licença) em que o projeto é distribuído |
 | README.md | Descreve algumas informações básicas do projeto |
 | .gitignore | Define os arquivos que **NÃO** serão subidos para o github |
+| .prettierrc.toml | Define o nosso estilo de código para maior organização |
 
 
 ## Pastas e suas funções:
