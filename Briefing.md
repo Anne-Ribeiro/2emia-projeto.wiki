@@ -17,7 +17,7 @@ Otimização do site para buscas através de crawlers e mecanismos de busca. Exe
 ### Há uma data aproximada para que o site esteja pronto?
 Acredito que a data de entrega do projeto seja aproximadamente no dia 20/09
 
-
+Reddito
 ## INFORMAÇÕES GERAIS SOBRE O WEBSITE 
 
 ### Descreva o negócio/produto/empresa como se fosse uma pessoa … sério? Jovem? Confiável? ...? Justifique.
