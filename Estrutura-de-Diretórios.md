@@ -4,19 +4,21 @@ O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões par
 
 
 ```
-./
+.
 ├── index.html
 ├── LICENSE
 ├── README.md
-└── src/
-    ├── assets/
-    │   ├── CSS/
+└── src
+    ├── assets
+    │   ├── CSS
     │   │   └── style.css
-    │   ├── Images/
-    │   └── JS/
+    │   ├── Docs
+    │   │   └── briefing.pdf
+    │   ├── Images
+    │   └── JS
     │       └── script.js
-    └── HTML/
-        ├── components/
+    └── HTML
+        ├── components
         │   └── component.html
         └── other.html
 
@@ -49,6 +51,7 @@ confira a função de cada pasta:
 | src/ | Todos os arquivos relacionados a parte funcional do projeto |
 | assets/ | Arquivos que serão servidos ao cliente |
 | **CSS/** | Todos os arquivos .css (folhas de estilo) |
+| **Docs** | Outros documentos e assets como (.pdf .docx .odt) |
 | **Images** | Todas as imagens utilizadas no cliente (.svg, .png, .jpg ...)|
 | **JS** | Todos os arquivos .js (ECMAScript) utilizados no lado cliente|
 | HTML/ | Todas os arquivos .html (páginas que serão servidas) |
