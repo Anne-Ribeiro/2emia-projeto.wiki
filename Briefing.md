@@ -1,5 +1,7 @@
 # BRIEFING
 
+## Geral
+
 ### Quais são os principais objetivos do site?
 Possibilitar a acessibilidade de receitas culinárias de forma simples e intuitiva. E promover o compartilhamento de receitas.
 
