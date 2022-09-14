@@ -13,7 +13,7 @@ Este são os tópicos disponíveis até agora:
 - [Sobre a licença](https://github.com/Anne-Ribeiro/2emia-projeto/wiki/Sobre-a-Licen%C3%A7a)
 
 
-
+-------------------------------
 
 ### Este documento é parte da documentação do /Nome do Projeto/
 **Copyright (c) 2022 Anne dos Santos Ribeiro, Carolina Barbosa Pacífico de Almeida, Heloísa Real, Julie Missae Sanday, Maria Clara Gomes Gonçalves, Mateus Felipe da Silveira Vieira**
