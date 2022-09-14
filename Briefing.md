@@ -37,9 +37,9 @@ Acesse e descubra receitas de forma fácil rápida e acessível
 
 ### Quem são os concorrentes (se possível envie links de referência)?
 Alguns concorrentes do nosso produto são:
-Tudo Gostoso - https://www.tudogostoso.com.br/
-Receita da Hora - https://www.receitadahora.com/ 
-Tudo Receitas - https://www.tudoreceitas.com/ 
+- [Tudo Gostoso](https://www.tudogostoso.com.br/)
+- [Receita da Hora](https://www.receitadahora.com/)
+- [Tudo Receitas](https://www.tudoreceitas.com/)
 
 
 ## PÚBLICO-ALVO 
@@ -66,10 +66,10 @@ A empresa através de mais acessos ocorridos em decorrência dessa novas impleme
 ## APARÊNCIA (DESIGN) 
 
 ### Tem em mente alguma aparência para o web site?
- https://www.figma.com/file/hV3VmdIcAF7X02ZFEKa1F8/AC2---CG?node-id=0%3A1
+- [Figma Design](https://www.figma.com/file/hV3VmdIcAF7X02ZFEKa1F8/AC2---CG?node-id=0%3A1)
 
 ### Quais são alguns outros sites da web que você gosta? O que você gosta a respeito deles? Se possível, envie links de referência.
 Algumas referências de sites são:
-Bake and Cake Gourmet- https://bakeandcakegourmet.com.br/
-Oba Gastronomia - http://obagastronomia.com.br/
-Gastronomia no Brasil - http://gastronomianobrasil.com.br/ 
+- [Bake and Cake Gourmet](https://bakeandcakegourmet.com.br/)
+- [Oba Gastronomia](http://obagastronomia.com.br/)
+- [Gastronomia no Brasil](http://gastronomianobrasil.com.br/)
