@@ -4,7 +4,7 @@
 
 ### ➜ Contribuindo com código
 
-Infelizmente **NÃO** estamos aceitando contribuições externas de código, no momento, por motivos de avalição, mas sinta-se livre para forkear nossos repositórios e compartilhar suas mudanças conosco e quem sabe incorpora-las (com sua permissão) um dia 
+Infelizmente **NÃO** estamos aceitando contribuições externas de código, no momento, por motivos de avalição (de nossa escola), mas sinta-se livre para forkear nossos repositórios e compartilhar suas mudanças conosco e quem sabe incorpora-las (com sua permissão) um dia 
 
 -------------------------------
 
