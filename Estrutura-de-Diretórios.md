@@ -1,6 +1,6 @@
 # Estrutura de Diretórios 
 
-O /*Nome do Projeto*/ utiliza-se de vários arquivos com diversas extensões para funcionar corretamente por isso se torna vital manter uma estrutura de diretórios simples, organizada e bem documentada. Por isso atualmente utilizamos a seguinte estrutura:
+O Reddito utiliza-se de vários arquivos com diversas extensões para funcionar corretamente por isso se torna vital manter uma estrutura de diretórios simples, organizada e bem documentada. Por isso atualmente utilizamos a seguinte estrutura:
 
 
 ```
@@ -62,7 +62,7 @@ confira a função de cada pasta:
 -------------------------
 
 
-### Este documento é parte da documentação do /Nome do Projeto/
+### Este documento é parte da documentação do Reddito
 **Copyright (c) 2022 Anne dos Santos Ribeiro, Carolina Barbosa Pacífico de Almeida, Heloísa Real, Julie Missae Sanday, Maria Clara Gomes Gonçalves, Mateus Felipe da Silveira Vieira**
 
 [![GFDL logo ](https://www.gnu.org/graphics/gfdl-logo.svg)](https://www.gnu.org/licenses/fdl-1.3.html)
