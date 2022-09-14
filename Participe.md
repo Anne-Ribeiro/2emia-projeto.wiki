@@ -6,6 +6,11 @@
 
 Infelizmente **NÃO** estamos aceitando contribuições externas de código, no momento, por motivos de avalição (de nossa escola), mas sinta-se livre para forkear nossos repositórios e compartilhar suas mudanças conosco e quem sabe incorpora-las (com sua permissão) um dia 
 
+
+### Compartilhando
+
+Você pode compartilhar nosso projeto  e seus forks uma comunidade viva e engajada é o que cria um projeto de sucesso
+
 -------------------------------
 
 ### Este documento é parte da documentação do Reddito
