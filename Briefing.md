@@ -1,72 +1,72 @@
-BRIEFING
+# BRIEFING
 
-Quais são os principais objetivos do site?
+### Quais são os principais objetivos do site?
 Possibilitar a acessibilidade de receitas culinárias de forma simples e intuitiva. E promover o compartilhamento de receitas.
 
-Que tipo de site ele é?
+### Que tipo de site ele é?
 Esse site registra receitas culinárias, com fácil acesso, para ajudar no dia a dia das pessoas.
 
-Quais são as mensagens mais importantes que o site deve passar aos visitantes?
+### Quais são as mensagens mais importantes que o site deve passar aos visitantes?
 Nós temos a intenção de passar para o cliente a mensagem de que esse site irá servir para ajudá-lo a se organizar e consultar suas receitas favoritas, quando quiser. Ele também possibilita o usuário a compartilhar suas receitas.
 
-Quais são os planos para promover o site?
+### Quais são os planos para promover o site?
 Otimização do site para buscas através de crawlers e mecanismos de busca. Exemplo otimização de Palavras Chaves (SEO)
 
-Há uma data aproximada para que o site esteja pronto?
+### Há uma data aproximada para que o site esteja pronto?
 Acredito que a data de entrega do projeto seja aproximadamente no dia 20/09
 
 
-INFORMAÇÕES GERAIS SOBRE O WEBSITE 
+## INFORMAÇÕES GERAIS SOBRE O WEBSITE 
 
-Descreva o negócio/produto/empresa como se fosse uma pessoa … sério? Jovem? Confiável? ...? Justifique.
+### Descreva o negócio/produto/empresa como se fosse uma pessoa … sério? Jovem? Confiável? ...? Justifique.
 Arquétipo de design: O Prestativo 
 
-Quais são os pontos fortes e fracos do negócio/produto/empresa? Por quê?
+### Quais são os pontos fortes e fracos do negócio/produto/empresa? Por quê?
 
-Positivos:
+***Positivos:***
 Interface simples e intuitiva permitindo a acessibilidade do produto.
 Fácil personalização e customização permitindo diversos casos de uso.
 
-Negativos:
+***Negativos:***
 A alta concorrência de outros sites nesse ramo de mercado.
 
-Qual a mensagem que melhor descreve o conteúdo/atuação do negócio/produto/empresa?
+### Qual a mensagem que melhor descreve o conteúdo/atuação do negócio/produto/empresa?
 Acesse e descubra receitas de forma fácil rápida e acessível 
 
-Quem são os concorrentes (se possível envie links de referência)?
+### Quem são os concorrentes (se possível envie links de referência)?
 Alguns concorrentes do nosso produto são:
 Tudo Gostoso - https://www.tudogostoso.com.br/
 Receita da Hora - https://www.receitadahora.com/ 
 Tudo Receitas - https://www.tudoreceitas.com/ 
 
 
-PÚBLICO-ALVO 
+## PÚBLICO-ALVO 
 
-O que o site irá oferecer ao seu público-alvo?
+### O que o site irá oferecer ao seu público-alvo?
 O site oferecerá ajuda na praticidade de consultar as receitas personalizadas do usuário
 
-O que os visitantes devem fazer no site?
+### O que os visitantes devem fazer no site?
 Os visitantes podem cadastrar as suas próprias receitas, podendo avaliá-las como favoritas ou não e também podendo editá-las como quiser a qualquer hora. 
 
-Qual o conhecimento que os visitantes do site têm de internet/web? E o conhecimento técnico?
+### Qual o conhecimento que os visitantes do site têm de internet/web? E o conhecimento técnico?
 O site visa criar um ambiente acessível (para todos os públicos) requerendo pouco ou nenhum conhecimento técnico.  
 
 
-CONTEÚDO 
+## CONTEÚDO 
 
-Que informação do site mudará(atualização)? Com que frequência e com que abrangência?
+### Que informação do site mudará(atualização)? Com que frequência e com que abrangência?
 1 vez por semana, utilizando-se de de integração contínua (CI), para possibilitar uma experiência estável e atualizadas para os clientes
 
-Quem se beneficia com as atualizações?
+### Quem se beneficia com as atualizações?
  Os usuários através de novas features possibilitando uma experiência coesa e estável que atenda as necessidades do cliente.
 A empresa através de mais acessos ocorridos em decorrência dessa novas implementações.
 
-APARÊNCIA (DESIGN) 
+## APARÊNCIA (DESIGN) 
 
-Tem em mente alguma aparência para o web site?
+### Tem em mente alguma aparência para o web site?
  https://www.figma.com/file/hV3VmdIcAF7X02ZFEKa1F8/AC2---CG?node-id=0%3A1
 
-Quais são alguns outros sites da web que você gosta? O que você gosta a respeito deles? Se possível, envie links de referência.
+### Quais são alguns outros sites da web que você gosta? O que você gosta a respeito deles? Se possível, envie links de referência.
 Algumas referências de sites são:
 Bake and Cake Gourmet- https://bakeandcakegourmet.com.br/
 Oba Gastronomia - http://obagastronomia.com.br/
