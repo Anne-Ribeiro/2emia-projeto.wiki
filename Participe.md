@@ -4,12 +4,18 @@
 
 ### ➜ Contribuindo com código
 
-Infelizmente **NÃO** estamos aceitando contribuições externas de código, no momento, por motivos de avalição (de nossa escola), mas sinta-se livre para forkear nossos repositórios e compartilhar suas mudanças conosco e quem sabe incorpora-las (com sua permissão) um dia 
+Infelizmente **NÃO** estamos aceitando contribuições externas de código, no momento, por motivos de avalição (de nossa escola), mas sinta-se livre para forkear nossos repositórios e compartilhar suas mudanças conosco e quem sabe incorpora-las em nosso projeto (com sua permissão) um dia 
 
 
 ### ➜ Compartilhando
 
 Você pode compartilhar nosso projeto  e seus forks uma comunidade viva e engajada é o que cria um projeto de sucesso
+
+
+### ➜ Sugerindo Propostas 
+
+A importância de um projeto se deve a atender alguma demanda de um certo nicho e para isso conhecer nosso público e propostas é fundamental, você pode se comunicar com nossos contribuidores nas 
+ [inssues](https://github.com/Anne-Ribeiro/2emia-projeto/issues) do github
 
 -------------------------------
 
